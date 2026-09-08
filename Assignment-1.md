@@ -8,5 +8,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Name - [post title](post url)
  - Yining - homework(www.1023.io/)
+ - Danielle - homework(https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW-1-3d58566b2261808f896be6e078352380?pvs=74) 
 
 
