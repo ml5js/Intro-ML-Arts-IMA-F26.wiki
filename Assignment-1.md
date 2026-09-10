@@ -7,7 +7,7 @@
 _(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
  - Name - [post title](post url)
- - Yining - homework(www.1023.io/)
- - Danielle - homework(https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW-1-3d58566b2261808f896be6e078352380?pvs=74) 
+ - Yining - [homework](www.1023.io/)
+ - Danielle - [homework](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW-1-3d58566b2261808f896be6e078352380?pvs=74) 
 
 
