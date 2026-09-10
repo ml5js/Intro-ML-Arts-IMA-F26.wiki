@@ -1,0 +1,1 @@
+[Lucy week 1 Homework](https://lucywyliu.notion.site/Week-1-3d73d4e89a2e8057a695cf6534fbcd5f?source=copy_link)
