@@ -14,4 +14,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Angelica - [homework](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-1)
 - Sally - [homework](https://app.notion.com/p/Sally-Song_Assignment-1-3d5cd98059f9809593ddd1b4659df646?source=copy_link)
 - Mahsa - [homework](https://app.notion.com/p/Assignment-1-bc963ece995a4237b8e1e49f3ef58dda?source=copy_link)
+- Jason - [homework](https://www.notion.so/Week-1-What-Does-the-Model-Actually-See-f3839d730e8b83c3b2c681d5db5c8083?source=copy_link)
 - Fiona - [homework](https://app.notion.com/p/Assignment-1-3d8c37038e028073a4c0ce1add72576f?source=copy_link)
