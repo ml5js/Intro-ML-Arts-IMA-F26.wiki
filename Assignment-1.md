@@ -12,5 +12,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Lucy - [Homework](https://lucywyliu.notion.site/Week-1-3d73d4e89a2e8057a695cf6534fbcd5f?source=copy_link)
 - Meena - [People's Guide to Ai & Image Classification](https://meenamangroo16.wixsite.com/my-site/post/a-people-s-guide-to-ai)
  - Angelica - [homework](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-1)
-- Sally - [howmework](https://app.notion.com/p/Sally-Song_Assignment-1-3d5cd98059f9809593ddd1b4659df646?source=copy_link)
+- Sally - [homework](https://app.notion.com/p/Sally-Song_Assignment-1-3d5cd98059f9809593ddd1b4659df646?source=copy_link)
 
