@@ -13,4 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Meena - [People's Guide to Ai & Image Classification](https://meenamangroo16.wixsite.com/my-site/post/a-people-s-guide-to-ai)
  - Angelica - [homework](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-1)
 - Sally - [homework](https://app.notion.com/p/Sally-Song_Assignment-1-3d5cd98059f9809593ddd1b4659df646?source=copy_link)
-
+- Mahsa - {homework] (https://app.notion.com/p/Assignment-1-bc963ece995a4237b8e1e49f3ef58dda?source=copy_link)
