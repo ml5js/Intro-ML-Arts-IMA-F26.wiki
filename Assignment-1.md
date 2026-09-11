@@ -17,4 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jason - [homework](https://www.notion.so/Week-1-What-Does-the-Model-Actually-See-f3839d730e8b83c3b2c681d5db5c8083?source=copy_link)
 - Fiona - [homework](https://app.notion.com/p/Assignment-1-3d8c37038e028073a4c0ce1add72576f?source=copy_link)
 - Eric - [homework](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%201/Assignment_1.md)
-- Amina - [homework] (https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7?source=copy_link)
+- Amina - [homework](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7?source=copy_link)
