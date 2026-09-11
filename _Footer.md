@@ -1,1 +1,0 @@
-Sally - [homework](https://app.notion.com/p/Sally-Song_Assignment-1-3d5cd98059f9809593ddd1b4659df646?source=copy_link)
