@@ -10,6 +10,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Yining - [homework](www.1023.io/)
  - Danielle - [homework](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW-1-3d58566b2261808f896be6e078352380?pvs=74) 
 - Lucy - [Homework](https://lucywyliu.notion.site/Week-1-3d73d4e89a2e8057a695cf6534fbcd5f?source=copy_link)
--Meena - [People's Guide to Ai & Image Classification](https://meenamangroo16.wixsite.com/my-site/post/a-people-s-guide-to-ai)
+- Meena - [People's Guide to Ai & Image Classification](https://meenamangroo16.wixsite.com/my-site/post/a-people-s-guide-to-ai)
 
 
