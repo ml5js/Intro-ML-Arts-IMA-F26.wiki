@@ -1,1 +1,0 @@
-https://meenamangroo16.wixsite.com/my-site/post/a-people-s-guide-to-ai
