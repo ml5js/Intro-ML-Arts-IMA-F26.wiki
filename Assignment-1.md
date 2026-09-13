@@ -19,4 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Eric - [homework](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%201/Assignment_1.md)
 - Amina - [homework](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7?source=copy_link)
 - Yiyan - [Homework](https://shy-king-692.notion.site/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b)
-- Claire - [homework 1] (https://app.notion.com/p/Assignment-1-3d96ca66d295805bacd1daaa52318bdd?source=copy_link)
+- Claire - [homework1](https://app.notion.com/p/Assignment-1-3d96ca66d295805bacd1daaa52318bdd?source=copy_link)
