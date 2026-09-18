@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sally - [hw](https://app.notion.com/p/Sally-Song_Assignment-2-3dfcd98059f9809cb8cdc15bd600215a?source=copy_link)
 - Amina - [week02](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Claire - [Week02](https://app.notion.com/p/Assignment-2-3dd6ca66d29580189af2d930dc670fd6)
+- Eric - [week02](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%202/Assignment_2.md)
