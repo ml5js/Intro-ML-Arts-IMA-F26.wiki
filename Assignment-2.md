@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Lucy - [Assignment 2](https://editor.p5js.org/wl3512/full/MyftXq4c60), [emotion detector](https://www.notion.so/lucywyliu/week-2-3df3d4e89a2e80588598ec7ee8044a2c?source=copy_link), [progress](https://drive.google.com/drive/u/0/folders/1LuyNOTTFGoYmCsg2i1M0Q-_7SEZv0Y-z)
  - Danielle - [assignment2](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW2-3df8566b226180dbb8fbd148f50e3b58?pvs=73), [Breathr](https://editor.p5js.org/dr3595/sketches/YRANbCl-D)
 - Yiyan _[week02](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
+- Meena [Week2_Homework](https://meenamangroo16.wixsite.com/my-site/post/ai-training-sets-my-teachable-machine-experiment)
