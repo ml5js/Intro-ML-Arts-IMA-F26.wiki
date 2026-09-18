@@ -13,4 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Danielle - [assignment2](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW2-3df8566b226180dbb8fbd148f50e3b58?pvs=73), [Breathr](https://editor.p5js.org/dr3595/sketches/YRANbCl-D)
 - Yiyan _[week02](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Meena [Week2_Homework](https://meenamangroo16.wixsite.com/my-site/post/ai-training-sets-my-teachable-machine-experiment)
-- Mahsa [Week 2] (https://app.notion.com/p/Assignment-2-3de027e8fbd380869252de729f8c1ad4?source=copy_link)
+- Mahsa [Week 2](https://app.notion.com/p/Assignment-2-3de027e8fbd380869252de729f8c1ad4?source=copy_link)
