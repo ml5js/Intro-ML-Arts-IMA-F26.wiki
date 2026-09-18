@@ -7,3 +7,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
 
+ - Angelica - [Week 2](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-2), [AvatarChat](https://editor.p5js.org/Rock-Shark/sketches/la3RMS60M)
