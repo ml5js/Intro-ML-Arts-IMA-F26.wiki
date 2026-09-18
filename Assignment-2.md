@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Meena [Week2_Homework](https://meenamangroo16.wixsite.com/my-site/post/ai-training-sets-my-teachable-machine-experiment)
 - Mahsa [Week 2](https://app.notion.com/p/Assignment-2-3de027e8fbd380869252de729f8c1ad4?source=copy_link)
 - Sally - [hw](https://app.notion.com/p/Sally-Song_Assignment-2-3dfcd98059f9809cb8cdc15bd600215a?source=copy_link)
+- Amina - [week02](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
