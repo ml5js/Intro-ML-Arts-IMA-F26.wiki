@@ -8,4 +8,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
 
  - Angelica - [Week 2](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-2), [AvatarChat](https://editor.p5js.org/Rock-Shark/sketches/la3RMS60M)
- - Jamie - [Assignment 2] https://app.notion.com/p/Assignment-2-3d8d5bf87bed807e8a85c7db102ed46a?source=copy_link, https://editor.p5js.org/cs6917/sketches/C0-5X3nnO
+ - Jamie - [Assignment 2](https://app.notion.com/p/Assignment-2-3d8d5bf87bed807e8a85c7db102ed46a?source=copy_link), [Eye Contact](https://editor.p5js.org/cs6917/sketches/C0-5X3nnO)
