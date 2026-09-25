@@ -8,3 +8,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 
 - Lucy - [blog week 3](https://www.notion.so/lucywyliu/week-3-3e53d4e89a2e809cb7f3efd5b8a2c3b9?source=copy_link), [p5 body](https://editor.p5js.org/wl3512/sketches/w_B1ntTDf)
+
+- Danielle - [Danielle Riss week 3](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW3-3e58566b22618046af37f4aca11e3382), [p5 sketch title](https://editor.p5js.org/dr3595/sketches/SU_EbXilb)
