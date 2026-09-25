@@ -26,3 +26,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Amina - [week 3](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [p5.js sketch](https://editor.p5js.org/am13870/full/dHVkgaBpe)
 
 - Fiona - [Assignment 3](https://app.notion.com/p/Assignment-3-3e6c37038e0280adbb17f756d401dfca?source=copy_link)
+
+- Jason - [Week 3](https://app.notion.com/p/Week-3-Body-Models-3e639d730e8b801ca8aee487f317f1f7?source=copy_link)
