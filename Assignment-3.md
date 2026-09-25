@@ -18,3 +18,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sally - [hw](https://app.notion.com/p/Sall-Song_Assignment-3-3e6cd98059f980e68d53e40eca8ff9be?pvs=12)
 
 - Angelica - [Week3](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week3), [Rainbow Vomit](https://editor.p5js.org/Rock-Shark/sketches/sBCfabUim)
+
+-Claire - [Week3] (https://app.notion.com/p/Assignment-3-POSE-3e46ca66d295804d9876d8136d5c3fe3)
