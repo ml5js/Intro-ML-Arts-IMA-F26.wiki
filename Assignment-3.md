@@ -21,6 +21,8 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Claire - [Week3](https://app.notion.com/p/Assignment-3-POSE-3e46ca66d295804d9876d8136d5c3fe3)
 
-- Eric - [Assignment 3](https://github.com/Escapeyuki/Intro-to-ML/tree/main/Assignment%203)
+- Eric - [Assignment 3](https://app.notion.com/p/Assignment-3-3e6c37038e0280adbb17f756d401dfca?source=copy_link)
 
 - Amina - [week 3](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [p5.js sketch](https://editor.p5js.org/am13870/full/dHVkgaBpe)
+
+- Fiona - [Assignment 3](https://app.notion.com/p/Assignment-3-3e6c37038e0280adbb17f756d401dfca?source=copy_link)
