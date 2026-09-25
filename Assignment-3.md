@@ -11,6 +11,6 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Danielle - [Danielle Riss week 3](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW3-3e58566b22618046af37f4aca11e3382), [p5 sketch title](https://editor.p5js.org/dr3595/sketches/SU_EbXilb)
 
--Mahsa - [Week 3 HW](https://app.notion.com/p/Assignment-3-3e5027e8fbd38015b2a4cc986f825d2f?source=copy_link), [P5 sketch](https://editor.p5js.org/mb10362/full/-V_dsg8Tr)
+- Mahsa - [Week 3 HW](https://app.notion.com/p/Assignment-3-3e5027e8fbd38015b2a4cc986f825d2f?source=copy_link), [P5 sketch](https://editor.p5js.org/mb10362/full/-V_dsg8Tr)
 
--Meena - [Week 3 BodyPose_HW](https://meenamangroo16.wixsite.com/my-site/post/body-pose-spotlight)
+- Meena - [Week 3 BodyPose_HW](https://meenamangroo16.wixsite.com/my-site/post/body-pose-spotlight)
