@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Amina - [week02](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Claire - [Week02](https://app.notion.com/p/Assignment-2-3dd6ca66d29580189af2d930dc670fd6)
 - Eric - [week02](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%202/Assignment_2.md)
+- Ervin - [Week 2  Cough Severity Classifier]([https://jiqiz.com/2026/09/18/week-2-2/](https://urldefense.proofpoint.com/v2/url?u=https-3A__jiqiz.com_2026_09_18_week-2D2-2D2_&d=DwMFaQ&c=slrrB7dE8n7gBJbeO0g-IQ&r=hIkTPCd7A4pzB0WieHA64g&m=P0nGe_YFZ5MGLhHeEMVzuA2mu_SV9-yR3XZEgMxLHeEhxuD3bZ7ggWrcxmGkrQSl&s=K1DbAr3WrQgJCS7I0u67fhg8eJnPmRlHe2Shr-Mhfkw&e=))
