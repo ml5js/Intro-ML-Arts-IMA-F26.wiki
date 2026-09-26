@@ -29,4 +29,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Jason - [Week 3](https://app.notion.com/p/Week-3-Body-Models-3e639d730e8b801ca8aee487f317f1f7?source=copy_link)
 
--Yiyan - [post](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)[p5js](https://editor.p5js.org/yiyan25/full/RxqJffpQB)
+- Yiyan - [post](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)[p5js](https://editor.p5js.org/yiyan25/full/RxqJffpQB)
