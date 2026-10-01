@@ -7,3 +7,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 
+- Lucy - [week 4](https://app.notion.com/p/lucywyliu/week-4-3ea3d4e89a2e8005bcf8e78b6b396b65), [p5 hand gestures](https://editor.p5js.org/wl3512/sketches/TO1jyBf_J)
