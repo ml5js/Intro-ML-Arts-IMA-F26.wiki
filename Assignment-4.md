@@ -14,4 +14,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Angelica - [Week 4](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week4), [Magic circle](https://editor.p5js.org/Rock-Shark/sketches/OttMS04Lx)
 - Danielle - [Week 4](https://app.notion.com/p/Riss-intro-to-ML-HW4-3ed8566b226180f4a3b2dcce78c1afc1?showMoveTo=true&saveParent=true), [Butterfly Flame](https://editor.p5js.org/dr3595/sketches/oR0CuXUtk)
 - Sally - [HW](https://app.notion.com/p/Intro-to-ML_hw-3d7cd98059f980589f13f5537c0b59d2?source=copy_link)
+- Mahsa - [Week 4](https://app.notion.com/p/Assignment-4-3ec027e8fbd38069b30ff380e2b6d6b2?source=copy_link), [p5](https://editor.p5js.org/mb10362/full/FzTeC1Agh)
 
