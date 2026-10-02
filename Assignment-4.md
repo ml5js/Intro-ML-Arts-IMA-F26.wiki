@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yiyan - [week04](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link), [p5 keep the cat dry](https://editor.p5js.org/yiyan25/full/rt9cELiG2)
 - Meena - [Week 4_HandPose](https://meenamangroo16.wixsite.com/my-site/post/the-meaning-we-give-ai)
 - Claire - [Week 4 assignment](https://app.notion.com/p/Assignment-4-3ec6ca66d2958022abdef1fd1393f32a)
+- Angelica - [Week 4](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week4), [Magic circle](https://editor.p5js.org/Rock-Shark/sketches/OttMS04Lx)
