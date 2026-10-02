@@ -8,4 +8,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 
 - Lucy - [week 4](https://app.notion.com/p/lucywyliu/week-4-3ea3d4e89a2e8005bcf8e78b6b396b65), [p5 hand gestures](https://editor.p5js.org/wl3512/sketches/TO1jyBf_J)
-- Yiyan - [week04](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link), [p5 keep the cat dry](https://editor.p5js.org/yiyan25/full/rt9cELiG2), [Demo](https://drive.google.com/file/d/18u7AWMQFAQGGJDujYDsJKMt1-r25YGnE/view?usp=sharing)
+- Yiyan - [week04](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link), [p5 keep the cat dry](https://editor.p5js.org/yiyan25/full/rt9cELiG2)
