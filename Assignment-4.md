@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sally - [HW](https://app.notion.com/p/Intro-to-ML_hw-3d7cd98059f980589f13f5537c0b59d2?source=copy_link)
 - Mahsa - [Week 4](https://app.notion.com/p/Assignment-4-3ec027e8fbd38069b30ff380e2b6d6b2?source=copy_link), [p5](https://editor.p5js.org/mb10362/full/FzTeC1Agh)
 - Eric - [Assignment 4](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%204/Assignment_4.md)
+- Amina - [week04](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [DJ Experiments](https://editor.p5js.org/am13870/full/UxuaMo0ch)
