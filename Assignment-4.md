@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Eric - [Assignment 4](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%204/Assignment_4.md)
 - Amina - [week04](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [DJ Experiments](https://editor.p5js.org/am13870/full/UxuaMo0ch)
 - Bellan - [week04](https://docs.google.com/document/d/1z-wTBzlykyTEuPSaVXJDQs9uluSWOQXfFr4wmm81n7U/edit?usp=sharing), [p5js] (https://editor.p5js.org/gl3034/sketches/ajChz63-K)
+- Jessica - [week 4](https://app.notion.com/p/Week-4-3ed64764e32d803aa9ebf4cccab52171)
