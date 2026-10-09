@@ -13,6 +13,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sally - [HW](https://app.notion.com/p/Sally-Song_Assignment-5-3eecd98059f980ac989bd3f3447ab49c?source=copy_link)
 - Yiyan - [Week05HW](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Bella - [HW](https://docs.google.com/document/d/1Yo0iIguhjIqDIBXNIDgCmDEaSXMltyWmkfEIjy_pOf4/edit?usp=sharing)
+- Jamie - [HW] (https://app.notion.com/p/Assignment-5-3f4d5bf87bed80b88c3de5feb327479d?source=copy_link)
 - Angelica - [Week5](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-5), [The flowers](https://editor.p5js.org/Rock-Shark/sketches/p0OLC1BwI)
 - Eric - [Assignment_5](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%205/Assignment_5.md)
 - Amina - [week 5](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
