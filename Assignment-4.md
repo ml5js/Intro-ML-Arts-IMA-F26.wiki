@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Amina - [week04](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [DJ Experiments](https://editor.p5js.org/am13870/full/UxuaMo0ch)
 - Bellan - [week04](https://docs.google.com/document/d/1z-wTBzlykyTEuPSaVXJDQs9uluSWOQXfFr4wmm81n7U/edit?usp=sharing), [p5js] (https://editor.p5js.org/gl3034/sketches/ajChz63-K)
 - Jessica - [week 4](https://app.notion.com/p/Week-4-3ed64764e32d803aa9ebf4cccab52171)
+- Jason - [week 4](https://app.notion.com/p/Week-4-Hand-Models-3e739d730e8b80e0a05cd49ecae5d581?source=copy_link)
