@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Bella - [HW](https://docs.google.com/document/d/1Yo0iIguhjIqDIBXNIDgCmDEaSXMltyWmkfEIjy_pOf4/edit?usp=sharing)
 - Angelica - [Week5](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-5), [The flowers](https://editor.p5js.org/Rock-Shark/sketches/p0OLC1BwI)
 - Eric - [Assignment_5](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%205/Assignment_5.md)
+- Amina - [week 5](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
