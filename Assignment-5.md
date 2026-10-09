@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Danielle - [week5 hw](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW5-3f48566b226180118e10e7a83f629ed5?pvs=73) 
 - Sally - [HW](https://app.notion.com/p/Sally-Song_Assignment-5-3eecd98059f980ac989bd3f3447ab49c?source=copy_link)
 - Yiyan - [Week05HW](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
+- Bella - [HW](https://docs.google.com/document/d/1Yo0iIguhjIqDIBXNIDgCmDEaSXMltyWmkfEIjy_pOf4/edit?usp=sharing)
