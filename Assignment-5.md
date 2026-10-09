@@ -10,3 +10,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire - [Week5](https://app.notion.com/p/Assignment-4-3f26ca66d295806fa698ddc3f0aa6792)
 - Meena - [Week5_FaceMesh&Ai](https://meenamangroo16.wixsite.com/my-site/post/facemesh-ai-and-the-things-we-leave-behind)
 - Danielle - [week5 hw](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW5-3f48566b226180118e10e7a83f629ed5?pvs=73) 
+- Sally - [HW](https://app.notion.com/p/Sally-Song_Assignment-5-3eecd98059f980ac989bd3f3447ab49c?source=copy_link)
