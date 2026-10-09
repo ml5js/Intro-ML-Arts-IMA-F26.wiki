@@ -9,4 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Claire - [Week5](https://app.notion.com/p/Assignment-4-3f26ca66d295806fa698ddc3f0aa6792)
 - Meena - [Week5_FaceMesh&Ai](https://meenamangroo16.wixsite.com/my-site/post/facemesh-ai-and-the-things-we-leave-behind)
-
+- Danielle - [week5 hw] (https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW5-3f48566b226180118e10e7a83f629ed5?pvs=73) 
