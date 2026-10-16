@@ -21,4 +21,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jessica - [week 4](https://app.notion.com/p/Week-4-3ed64764e32d803aa9ebf4cccab52171)
 - Jason - [week 4](https://app.notion.com/p/Week-4-Hand-Models-3e739d730e8b80e0a05cd49ecae5d581?source=copy_link)
 - Fiona - [week 4](https://app.notion.com/p/3f4c37038e0280ed9333efb2605b1586?source=copy_link)
-- Ervin - [week 4]（https://jiqiz.com/2026/10/02/week4/）
+- Ervin - [week 4](https://jiqiz.com/2026/10/02/week4/)
