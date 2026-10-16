@@ -33,3 +33,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 
 - Bella - Week 3(https://docs.google.com/document/d/1_hr55bq0rKFjQ-uqfH154es4udzvhh-bUpPMlkwwm9U/edit?usp=sharing), [p5.js sketch] (https://docs.google.com/document/d/1Csg0-GGbiMkjuIyN3OPzp2JwfChisCV7W5_AT_NwFwQ/edit?usp=sharing)
+- Ervin - [Week3](https://jiqiz.com/2026/09/24/week3-2/)
