@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Eric - [Assignment 6](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%206/Assignment_6.md)
 - Claire - [week 6](https://app.notion.com/p/Assignment-5-3fb6ca66d2958068a75dfbd915bdeb41?showMoveTo=true&saveParent=true)
 - Bella - [Assignment 6](https://docs.google.com/document/d/10oE-mylJw4p5PkpP6PMR87rUKCuF3U0qPiq2vK7JvRk/edit?usp=sharing)
+- Angelica - [Week 6](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-6), [Flappy Bird](https://editor.p5js.org/Rock-Shark/sketches/qe4Viy2Ub)
