@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Eric - [Assignment_5](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%205/Assignment_5.md)
 - Amina - [week 5](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Jason - [Week 5](https://app.notion.com/p/Week-5-Face-Mesh-3f439d730e8b803e86cad806cbf662f5?source=copy_link)
+— Ervin - [Week 5](https://github.com/ml5js/Intro-ML-Arts-IMA-F26/tree/main/05-face-modals#assignment-5)
