@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Angelica - [Week 6](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-6), [Flappy Bird](https://editor.p5js.org/Rock-Shark/sketches/qe4Viy2Ub)
 - Lucy Liu - [Voice → plasma:TouchDesigner](https://wl3512-lab.github.io/ml-arts-voice-plasma/), [Voice → plasma (p5.js)](https://wl3512-lab.github.io/ml-arts-voice-plasma/sketch/)
 - Yiyan - [Week06](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
+- Amina - [week06](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
