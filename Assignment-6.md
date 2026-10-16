@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Danielle- [Week 6](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW6-3fb8566b22618045bb3bc931f049c673?pvs=73) 
 - Mahsa - [Week 6](https://app.notion.com/p/Assignment-6-3fa027e8fbd380f49c80d812e789cf8e?source=copy_link)
 - Eric - [Assignment 6](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%206/Assignment_6.md)
+- Claire - [week 6](https://app.notion.com/p/Assignment-5-3fb6ca66d2958068a75dfbd915bdeb41?showMoveTo=true&saveParent=true)
