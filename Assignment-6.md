@@ -8,3 +8,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Sally - [HW](https://app.notion.com/p/Sally-Song_Assignment-6-3fbcd98059f98071b5a2e7afdd6023c2?source=copy_link)
+- Jason - [Week 6](https://app.notion.com/p/Week-6-Sound-Classifiers-3fb39d730e8b80cc8252e8dbb8c62712?source=copy_link)
