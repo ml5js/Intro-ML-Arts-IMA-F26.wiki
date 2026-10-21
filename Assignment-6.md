@@ -20,3 +20,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jamie - [Assignment 6](https://app.notion.com/p/Assignment-6-3ffd5bf87bed80b4a7a9c64dd2f15252?source=copy_link)
 - Yiyan - [Week06](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Amina - [week06](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
+- Ervin - [week06](https://jiqiz.com/2026/10/21/week6/)
