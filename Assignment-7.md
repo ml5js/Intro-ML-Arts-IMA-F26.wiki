@@ -10,3 +10,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Meena - [Week7_NN](https://meenamangroo16.wixsite.com/my-site/post/teaching-a-little-creaturewhere-it-s-welcome)
 - Danielle - [Danielle Riss week 7 HW](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW7-4028566b226180fb8122da55d7b13155?pvs=73), [Samsa and friends](https://editor.p5js.org/dr3595/sketches/PV8UWZcFh)
 - Angelica - [Week 7](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-7?authuser=2), [Predictive Dodge](https://editor.p5js.org/Rock-Shark/sketches/DPuJXgQut)
+- Mahsa - [Week 7](https://app.notion.com/p/Assignment-7-3fd027e8fbd380628f98c53b5f925c25?source=copy_link)
