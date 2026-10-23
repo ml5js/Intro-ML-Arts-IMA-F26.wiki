@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Angelica - [Week 7](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-7?authuser=2), [Predictive Dodge](https://editor.p5js.org/Rock-Shark/sketches/DPuJXgQut)
 - Mahsa - [Week 7](https://app.notion.com/p/Assignment-7-3fd027e8fbd380628f98c53b5f925c25?source=copy_link)
 - Amina - [week 07: NeuralBirds](https://editor.p5js.org/am13870/full/hSsLhONJy), [reflection](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
+- Eric -[Assignment 7](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%207/Assignment_7.md)
