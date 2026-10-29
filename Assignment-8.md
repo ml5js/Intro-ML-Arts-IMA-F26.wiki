@@ -9,4 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 
 - lucy - [week 8 blog](https://app.notion.com/p/lucywyliu/week-8-4073d4e89a2e803db131d9ee68d3b9d5?source=copy_link), [p5 flower bloom](https://wl3512-lab.github.io/ml-arts-pixel-lily/sketch/)
-- Mahsa - [Week 8](https://app.notion.com/p/Assignment-8-408027e8fbd380829578c5f0abec5253?source=copy_link), [p5](https://editor.p5js.org/mb10362/full/qF9uVZukB0
+- Mahsa - [Week 8](https://app.notion.com/p/Assignment-8-408027e8fbd380829578c5f0abec5253?source=copy_link), [p5](https://editor.p5js.org/mb10362/full/qF9uVZukB0)
