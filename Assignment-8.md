@@ -14,4 +14,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sally - [week 8](https://app.notion.com/p/Sally-Song_Assignment-8-408cd98059f980bfaaebddb693a929c3?source=copy_link), [p5](https://editor.p5js.org/sallysong.yr/sketches/lfYVywqIv)
 - Meena - [Week 8_CNN](https://meenamangroo16.wixsite.com/my-site/post/feed-the-bug-exploring-convolutional-neural-networks)
 - Amina - [week08 post](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [Baroque Still Life](https://editor.p5js.org/am13870/full/vmUhTlGoB)
-- Danielle - [Week 8](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW8-4098566b2261801ca80ffd1f72bb77f5), [Art class](https://editor.p5js.org/dr3595/full/DD4sR4mAg)
+- Danielle - [Week 8](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW8-4098566b2261801ca80ffd1f72bb77f5), [Art class](https://editor.p5js.org/dr3595/sketches/DD4sR4mAg)
