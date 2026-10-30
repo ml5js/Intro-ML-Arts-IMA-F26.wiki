@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Meena - [Week 8_CNN](https://meenamangroo16.wixsite.com/my-site/post/feed-the-bug-exploring-convolutional-neural-networks)
 - Amina - [week08 post](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7), [Baroque Still Life](https://editor.p5js.org/am13870/full/vmUhTlGoB)
 - Danielle - [Week 8](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW8-4098566b2261801ca80ffd1f72bb77f5), [Art class](https://editor.p5js.org/dr3595/sketches/DD4sR4mAg)
+- Yiyan - [week08](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link), [P5](https://editor.p5js.org/yiyan25/full/5kTyyjuC2)
