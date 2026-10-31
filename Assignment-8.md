@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Claire - [week08][Landmark Learning Model](https://app.notion.com/p/Assignment-8-4096ca66d29580ffb340e4c53f089269?showMoveTo=true&saveParent=true)
 - Danielle - [Week 8](https://childish-durian-8dc.notion.site/Riss-intro-to-ML-HW8-4098566b2261801ca80ffd1f72bb77f5), [Art class](https://editor.p5js.org/dr3595/sketches/DD4sR4mAg)
 - Yiyan - [week08](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link), [P5](https://editor.p5js.org/yiyan25/full/5kTyyjuC2)
+- Eric - [assignment 8](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%208/Assignment_8.md)
