@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Meena - [Week9_LLM](https://meenamangroo16.wixsite.com/my-site/post/word-garden-crossword-when-words-grow-into-each-other)
 - Angelica - [Week 9](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-9)
 - Sally - [Week 9](https://app.notion.com/p/Intro-to-ML_hw-3d7cd98059f980589f13f5537c0b59d2?source=copy_link)
+- Claire - [Week 9](https://app.notion.com/p/Assignment-09-4106ca66d29580018567ec6d604ed651?source=copy_link)
