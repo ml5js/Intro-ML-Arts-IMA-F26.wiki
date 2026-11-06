@@ -7,4 +7,4 @@
 _(Please note you are welcome to post under a pseudonym and/or password protect your published assignment. For NYU blogs, privacy options are covered in the [NYU Wordpress Knowledge Base](https://wp.nyu.edu/knowledge/). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
-
+- Danielle Riss - [Danielle Riss hw 9](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-HW-9-4108566b226180c7a168d33820247326?source=copy_link) [Facestealr](https://editor.p5js.org/dr3595/sketches/QbQsBeMmy)
