@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Eric -[Assignment 9](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%209/Assignment_9.md)
 - Amina - [week09](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Yiyan - [week09](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
+- Bella - [week09](https://docs.google.com/document/d/1xcapzXYWtA-yLcCP1tSGhnQuUjVDG1F1acmUeLfbd40/edit?usp=sharing)
