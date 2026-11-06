@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Sally - [Week 9](https://app.notion.com/p/Intro-to-ML_hw-3d7cd98059f980589f13f5537c0b59d2?source=copy_link)
 - Claire - [Week 9](https://app.notion.com/p/Assignment-09-4106ca66d29580018567ec6d604ed651?source=copy_link)
 - Eric -[Assignment 9](https://github.com/Escapeyuki/Intro-to-ML/blob/main/Assignment%209/Assignment_9.md)
+- Amina - [week09](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
