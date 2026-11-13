@@ -14,3 +14,4 @@
 - Yiyan - [Week10](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Jamie - [Week10](https://app.notion.com/p/Final-Proposal-417d5bf87bed801cad29d4c44af8df69?source=copy_link)
 - Eric - [Final](https://github.com/Escapeyuki/Intro-to-ML/tree/main/Final)
+- Sally - [Final](https://app.notion.com/p/Final-Proposal_Sally-417cd98059f980249c7cf3b4d2e17332?source=copy_link)
