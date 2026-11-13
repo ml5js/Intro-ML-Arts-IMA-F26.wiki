@@ -13,6 +13,6 @@
 - Amina - [week10, final project proposal](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Yiyan - [Week10](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Jamie - [Week10](https://app.notion.com/p/Final-Proposal-417d5bf87bed801cad29d4c44af8df69?source=copy_link)
-- Jessica- [Final Proposal] (https://docs.google.com/presentation/d/1UfyvlcK42fFnbNK34iw8Q8lKe5txLIdMMGtNsE3bQis/edit?slide=id.h2607f9f31beb33f3_0_0#slide=id.h2607f9f31beb33f3_0_0)
+- Jessica- [Final Proposal](https://docs.google.com/presentation/d/1UfyvlcK42fFnbNK34iw8Q8lKe5txLIdMMGtNsE3bQis/edit?slide=id.h2607f9f31beb33f3_0_0#slide=id.h2607f9f31beb33f3_0_0)
 - Eric - [Final](https://github.com/Escapeyuki/Intro-to-ML/tree/main/Final)
 - Sally - [Final](https://app.notion.com/p/Final-Proposal_Sally-417cd98059f980249c7cf3b4d2e17332?source=copy_link)
