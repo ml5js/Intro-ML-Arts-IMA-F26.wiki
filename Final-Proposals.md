@@ -9,3 +9,4 @@
 - Claire - [Final Proposal](https://app.notion.com/p/Final-Project-Proposal-4176ca66d29580cfa785ea275bbb1706?showMoveTo=true&saveParent=true)
 - Angelica - [Final Proposal](https://docs.google.com/presentation/d/13Fvt5VZDehpZv5LxGfCyP8rdaMQp2E0B5MLzSk1pllM/edit?usp=sharing)
 - Mahsa - [Week 10](https://app.notion.com/p/Assignment-10-417027e8fbd380979db1dbdf465528f8?source=copy_link), [Slides](https://docs.google.com/presentation/d/1qKcUtA1QMafWUTaU28q2dRAYwol4Yed4BDXdwgRIx_0/edit?usp=sharing)
+- Amina - [week10, final project proposal](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
