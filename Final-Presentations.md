@@ -7,6 +7,7 @@
 
 - Welcome! 5:20 - 5:25
 - Your name, [Project link / Slides link]()
+- Danielle Riss, [[Project link / Slides link](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477?pvs=74)](Final Proposal)
 
 - BREAK 6:40 - 6:50
 
