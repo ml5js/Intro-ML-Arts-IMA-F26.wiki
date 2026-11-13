@@ -5,4 +5,4 @@
 
 - Name -- [blog title](post url), [slides title](slides URL)
 - Meena - [Final Proposal](https://meenamangroo16.wixsite.com/my-site/post/mycelium-final-project-proposal)
-- Danielle - [Final Proposal Blog](https://app.notion.com/p/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477)[Slides](https://docs.google.com/presentation/d/1uPIarRFdJiWKFyqlRXIlBCmihCzhUgl1DvUAt1zo9nY/edit?usp=sharing)
+- Danielle - [Final Proposal Blog](https://app.notion.com/p/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477) My slides: [Slides](https://docs.google.com/presentation/d/1uPIarRFdJiWKFyqlRXIlBCmihCzhUgl1DvUAt1zo9nY/edit?usp=sharing)
