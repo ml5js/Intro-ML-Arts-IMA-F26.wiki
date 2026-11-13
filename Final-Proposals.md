@@ -4,6 +4,7 @@
 2. Link to your blog post and slides below.
 
 - Name -- [blog title](post url), [slides title](slides URL)
+- Lucy - [week10, final project proposal](https://www.figma.com/slides/pzPFpG99KNkSSFGMcIV7pX/ML-Arts-final-proposal--lock-in--hands-free?t=0ACJYX0r4xFtFtO2-0)
 - Meena - [Final Proposal](https://meenamangroo16.wixsite.com/my-site/post/mycelium-final-project-proposal)
 - Danielle - [Final Proposal Blog](https://app.notion.com/p/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477) My slides: [Slides](https://docs.google.com/presentation/d/1uPIarRFdJiWKFyqlRXIlBCmihCzhUgl1DvUAt1zo9nY/edit?usp=sharing)
 - Claire - [Final Proposal](https://app.notion.com/p/Final-Project-Proposal-4176ca66d29580cfa785ea275bbb1706?showMoveTo=true&saveParent=true)
