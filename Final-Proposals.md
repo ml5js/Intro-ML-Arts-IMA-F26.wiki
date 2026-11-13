@@ -13,3 +13,4 @@
 - Amina - [week10, final project proposal](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Yiyan - [Week10](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Jamie - [Week10](https://app.notion.com/p/Final-Proposal-417d5bf87bed801cad29d4c44af8df69?source=copy_link)
+- Eric - [Final](https://github.com/Escapeyuki/Intro-to-ML/tree/main/Final)
