@@ -8,3 +8,4 @@
 - Danielle - [Final Proposal Blog](https://app.notion.com/p/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477) My slides: [Slides](https://docs.google.com/presentation/d/1uPIarRFdJiWKFyqlRXIlBCmihCzhUgl1DvUAt1zo9nY/edit?usp=sharing)
 - Claire - [Final Proposal](https://app.notion.com/p/Final-Project-Proposal-4176ca66d29580cfa785ea275bbb1706?showMoveTo=true&saveParent=true)
 - Angelica - [Final Proposal](https://docs.google.com/presentation/d/13Fvt5VZDehpZv5LxGfCyP8rdaMQp2E0B5MLzSk1pllM/edit?usp=sharing)
+- Mahsa - [Week 10](https://app.notion.com/p/Assignment-10-417027e8fbd380979db1dbdf465528f8?source=copy_link), [Slides](https://docs.google.com/presentation/d/1qKcUtA1QMafWUTaU28q2dRAYwol4Yed4BDXdwgRIx_0/edit?usp=sharing)
