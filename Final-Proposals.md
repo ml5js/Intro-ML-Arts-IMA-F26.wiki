@@ -17,4 +17,4 @@
 - Eric - [Final](https://github.com/Escapeyuki/Intro-to-ML/tree/main/Final)
 - Sally - [Final](https://app.notion.com/p/Final-Proposal_Sally-417cd98059f980249c7cf3b4d2e17332?source=copy_link)
 - Bella - [week 10 Proposal](https://docs.google.com/document/d/1hWjdenr6_ugTmy1FJnQn3XwkfXe03JyMi8P_B9GGnvw/edit?usp=sharing) [My slides](https://docs.google.com/presentation/d/1wZYZezRCfciDA0J40bx4v7l4Ov7swuFU/edit)
-- Ervin - [Final Proposal])(https://jiqiz.com/2026/11/13/how-did-i-sleep/)
+- Ervin - [Final Proposal](https://jiqiz.com/2026/11/13/how-did-i-sleep/)
