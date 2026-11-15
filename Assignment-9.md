@@ -11,6 +11,7 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - lucy liu - [lucy liu hw9](https://wl3512-lab.github.io/ml-arts-ransom-note/) [blog 9](https://app.notion.com/p/4103d4e89a2e81dbb30aea480d9f2e52)
 - Mahsa - [Week 9](https://app.notion.com/p/Assignment-9-410027e8fbd3806fa6fef641e785edc2?source=copy_link), [p5](https://editor.p5js.org/mb10362/full/gN89xzyNB)
 - Meena - [Week9_LLM](https://meenamangroo16.wixsite.com/my-site/post/word-garden-crossword-when-words-grow-into-each-other)
+- Ervin - [Week9_LLM](https://jiqiz.com/2026/11/15/week9/)
 - Angelica - [Week 9](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-9)
 - Sally - [Week 9](https://app.notion.com/p/Intro-to-ML_hw-3d7cd98059f980589f13f5537c0b59d2?source=copy_link)
 - Claire - [Week 9](https://app.notion.com/p/Assignment-09-4106ca66d29580018567ec6d604ed651?source=copy_link)
