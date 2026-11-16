@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Amina - [week09](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Yiyan - [week09](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Bella - [week09](https://docs.google.com/document/d/1xcapzXYWtA-yLcCP1tSGhnQuUjVDG1F1acmUeLfbd40/edit?usp=sharing)
+- Jason - [Week 9](https://app.notion.com/p/Week-9-Language-Models-41a39d730e8b807c9b3ec799e4fbf76b?source=copy_link)
