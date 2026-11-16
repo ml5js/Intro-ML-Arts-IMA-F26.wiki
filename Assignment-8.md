@@ -21,3 +21,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Bella - [assignment 8](https://docs.google.com/document/d/1cXJwEMib4z1T38eXN72VESlau6WZgqquo7QNCSRS1lc/edit?usp=sharing)
 - Ervin - [assignment 8](https://jiqiz.com/2026/11/05/week-8/)
 - Angelica - [Week 8](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-8),[Doodle Growth](https://editor.p5js.org/Rock-Shark/sketches/JNmb8q2JC)
+- Jason - [Assignment 8](https://app.notion.com/p/Week-8-Convolutional-Neural-Network-41a39d730e8b802fb0faea84ae0b3fcf?source=copy_link)
