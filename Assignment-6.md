@@ -21,3 +21,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Yiyan - [Week06](https://app.notion.com/p/Yiyan-Luo-Intro-ML-Arts-IMA-F26-3d763f5883ff80c88f96e39a9fdb550b?source=copy_link)
 - Amina - [week06](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - Ervin - [week06](https://jiqiz.com/2026/10/21/week6/)
+- Fiona - [week06](https://app.notion.com/p/HW-6-41ec37038e0280f28990d44978c61283?source=copy_link)
