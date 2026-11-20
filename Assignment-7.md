@@ -18,4 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jamie -[Assignment 7](https://app.notion.com/p/Assignmen-7-402d5bf87bed80208c3ad26fb92f7047?source=copy_link)
 - Bella -[assignment 7] (https://docs.google.com/document/d/14eDhadTShZtaC4zzZGRzhP_ZoB0KYhRNhp_SP0fRK-o/edit?usp=sharing)
 - Sally -[hw](https://app.notion.com/p/Sally-Song_Assignment-7-403cd98059f98027bd50fa32e9322662?source=copy_link)
-- Bella -[assignment 7] (https://app.notion.com/p/HW-7-41ec37038e028029a5a0e1399e306a1f?source=copy_link)
+- Fiona -[assignment 7] (https://app.notion.com/p/HW-7-41ec37038e028029a5a0e1399e306a1f?source=copy_link)
