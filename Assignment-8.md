@@ -22,3 +22,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Ervin - [assignment 8](https://jiqiz.com/2026/11/05/week-8/)
 - Angelica - [Week 8](https://sites.google.com/nyu.edu/shark-reef/machine-learning-for-the-arts/week-8),[Doodle Growth](https://editor.p5js.org/Rock-Shark/sketches/JNmb8q2JC)
 - Jason - [Assignment 8](https://app.notion.com/p/Week-8-Convolutional-Neural-Network-41a39d730e8b802fb0faea84ae0b3fcf?source=copy_link)
+- Fiona - [Assignment 8](https://app.notion.com/p/HW8-41ec37038e02802b87eff6e77c16437b?source=copy_link)
