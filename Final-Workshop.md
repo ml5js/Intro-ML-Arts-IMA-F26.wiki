@@ -21,7 +21,7 @@ This can mean something different for each project. If you are not sure how to d
 ### Group B Presenters: 7:00 - 8:20pm
 
 - Ervin (own Laptop)
-- Meena (laptop)[https://editor.p5js.org/mdm9900/full/pSebqLpM7]
+- Meena [laptop](https://editor.p5js.org/mdm9900/full/pSebqLpM7)
 - Fiona (my own laptop)
 - Jamie (own laptop)
 - Jason [Final](https://what-did-you-hear-jm.netlify.app)
