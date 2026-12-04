@@ -12,6 +12,7 @@ This can mean something different for each project. If you are not sure how to d
 - lucy (my own laptop)
 - Angelica (own laptop)
 - [Mahsa](https://editor.p5js.org/mb10362/sketches/6hnAXsu8Y)
+- Danielle Riss Website: [Documentation](https://wp.nyu.edu/tischschoolofthearts-drissportfolio/apostate-machine/) downstairs in clive davis 
 
 ### Group B Presenters: 7:00 - 8:20pm
 
