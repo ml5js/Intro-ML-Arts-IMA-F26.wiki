@@ -15,10 +15,11 @@ This can mean something different for each project. If you are not sure how to d
 - Danielle Riss Website: [Documentation](https://wp.nyu.edu/tischschoolofthearts-drissportfolio/apostate-machine/) downstairs in clive davis this needs to be before 6:00 when the gallery closes !!
 - Yiyan (my own laptop)
 - Sally (my own laptop)
+- Eric https://green-diff.pages.dev/
 
 
 ### Group B Presenters: 7:00 - 8:20pm
-- Eric https://green-diff.pages.dev/
+
 - Ervin (own Laptop)
 - Meena (laptop)[https://editor.p5js.org/mdm9900/full/pSebqLpM7]
 - Fiona (my own laptop)
