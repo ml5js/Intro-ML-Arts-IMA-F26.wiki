@@ -15,6 +15,7 @@ This can mean something different for each project. If you are not sure how to d
 - Danielle Riss Website: [Documentation](https://wp.nyu.edu/tischschoolofthearts-drissportfolio/apostate-machine/) downstairs in clive davis this needs to be before 6:00 when the gallery closes !!
 - Yiyan (my own laptop)
 - Sally (my own laptop)
+- Jason [“Final”](https://what-did-you-hear-jm.netlify.app)
 - Eric https://green-diff.pages.dev/
 
 
@@ -24,6 +25,5 @@ This can mean something different for each project. If you are not sure how to d
 - Meena (laptop)[https://editor.p5js.org/mdm9900/full/pSebqLpM7]
 - Fiona (my own laptop)
 - Jamie (own laptop)
-- Jason [Final](https://what-did-you-hear-jm.netlify.app)
 - Claire (have to run on my own laptop)
 - [Jessica](https://eskim060314-sudo.github.io/Dear-Future-/)
