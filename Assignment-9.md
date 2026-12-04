@@ -21,3 +21,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Bella - [week09](https://docs.google.com/document/d/1xcapzXYWtA-yLcCP1tSGhnQuUjVDG1F1acmUeLfbd40/edit?usp=sharing)
 - Jason - [Week 9](https://app.notion.com/p/Week-9-Language-Models-41a39d730e8b807c9b3ec799e4fbf76b?source=copy_link)
 - Fiona - [Week 9](https://app.notion.com/p/HW9-41ec37038e0280af9ea2d7f77ef7f761?source=copy_link)
+- Jamie - [Week 9](https://app.notion.com/p/Assignment-9-42cd5bf87bed802b9a48e127987a044e?source=copy_link)
