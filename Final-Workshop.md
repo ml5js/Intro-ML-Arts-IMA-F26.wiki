@@ -10,6 +10,7 @@ This can mean something different for each project. If you are not sure how to d
 ### Group A Presenters: 5:20 - 6:40
 - Amina (showing from my own laptop)
 - lucy (my own laptop)
+- Angelica (own laptop)
 
 ### Group B Presenters: 7:00 - 8:20pm
 
