@@ -26,7 +26,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 7:40–7:50 Fiona, [project link]()
 - 7:50–8:00 Jason, [project link]()
 - 8:00–8:10 Angelica, [project link](https://dancing-halva-018ac9.netlify.app/)
-- Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/)
+- Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/) [Final Project Notion Page](https://app.notion.com/p/Last-Meal-4326ca66d29580b9b8c5f05d6f5fdf41?source=copy_link)
 
 
 - 8:10–8:20 Thank you!
