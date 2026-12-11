@@ -15,14 +15,14 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 6:05–6:15 Mahsa, [project link](https://docs.google.com/presentation/d/1e4Cz8v9emn37Rd7OkV8r4Bl61F20RoAKhzVs1dT3Ns0/edit?usp=sharing)
 - 6:15–6:25 Amina, [Read Wear](https://github.com/am13870/ReadWear)
 - 6:25–6:35 Yiyan Luo, [project link]()
-- 6:35–6:45 Jamie, [project link]()
+- 6:35–6:45 Bella, [project link]()
 
 - BREAK 6:45–6:50
 
 - 6:50–7:00 Jessica, [project link](https://eskim060314-sudo.github.io/Dear-Future-Final/)
 - 7:00–7:10 Eric, [project link]()
 - 7:10–7:20 Sally Song, [project link]()
-- 7:20–7:30 Bella, [project link](https://app.notion.com/p/Final-Project-Documentation_Sally-433cd98059f980b58efcdab3d7524494?source=copy_link)
+- 7:20–7:30 Jamie, [project link](https://app.notion.com/p/Final-Project-Documentation_Sally-433cd98059f980b58efcdab3d7524494?source=copy_link)
 - 7:30–7:40 Ervin, [project link]()
 - 7:40–7:50 Fiona, [project link]()
 - 7:50–8:00 Jason, [project link]()
