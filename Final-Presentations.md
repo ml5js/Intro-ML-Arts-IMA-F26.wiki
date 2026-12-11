@@ -13,7 +13,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 5:45–5:55 Lucy Liu, [Lock In](https://lucyliu.xyz/lock-in.html)
 - 5:55–6:05 Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/)
 - 6:05–6:15 Mahsa, [project link]()
-- 6:15–6:25 Amina, [project link]()
+- 6:15–6:25 Amina, [Read Wear](https://github.com/am13870/ReadWear)
 - 6:25–6:35 Yiyan Luo, [project link]()
 - 6:35–6:45 Jamie, [project link]()
 
