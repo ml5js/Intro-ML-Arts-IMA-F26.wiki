@@ -19,7 +19,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 
 - BREAK 6:45–6:50
 
-- 6:50–7:00 Jessica, [project link]()
+- 6:50–7:00 Jessica, [project link](https://eskim060314-sudo.github.io/Dear-Future-Final/)
 - 7:00–7:10 Eric, [project link]()
 - 7:10–7:20 Sally Song, [project link]()
 - 7:20–7:30 Bella, [project link]()
