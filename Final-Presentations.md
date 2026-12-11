@@ -11,7 +11,6 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 5:25–5:35 Danielle Riss, [project link](https://childish-durian-8dc.notion.site/Final-Documentation-ML-4338566b226180f8a2a0e15b56ceb2df?pvs=74)  [slides](https://docs.google.com/presentation/d/1V5QGbZKL9XDLuiriPNYsHoQOzA462k6xLiTZxVS-CMI/edit?usp=sharing)
 - 5:35–5:45 Meena, [MyCelium](https://meenamangroo16.wixsite.com/my-site/post/mycelium-part-3-final-presentation)
 - 5:45–5:55 Lucy Liu, [Lock In](https://lucyliu.xyz/lock-in.html)
-- 5:55–6:05 Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/)
 - 6:05–6:15 Mahsa, [project link](https://docs.google.com/presentation/d/1e4Cz8v9emn37Rd7OkV8r4Bl61F20RoAKhzVs1dT3Ns0/edit?usp=sharing)
 - 6:15–6:25 Amina, [Read Wear](https://github.com/am13870/ReadWear)
 - 6:25–6:35 Yiyan Luo, [project link]()
@@ -27,5 +26,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 7:40–7:50 Fiona, [project link]()
 - 7:50–8:00 Jason, [project link]()
 - 8:00–8:10 Angelica, [project link](https://dancing-halva-018ac9.netlify.app/)
+- Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/)
+
 
 - 8:10–8:20 Thank you!
