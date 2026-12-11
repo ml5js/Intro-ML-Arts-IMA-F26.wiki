@@ -26,6 +26,6 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 7:30–7:40 Ervin, [project link]()
 - 7:40–7:50 Fiona, [project link]()
 - 7:50–8:00 Jason, [project link]()
-- 8:00–8:10 Angelica, [project link]()
+- 8:00–8:10 Angelica, [project link](https://dancing-halva-018ac9.netlify.app/)
 
 - 8:10–8:20 Thank you!
