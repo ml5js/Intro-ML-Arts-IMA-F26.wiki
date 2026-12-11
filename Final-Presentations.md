@@ -8,7 +8,7 @@
 Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 minutes. The break is 5 minutes so all 16 presentations fit before 8:20.
 
 - Welcome! 5:20–5:25
-- 5:25–5:35 Danielle Riss, [project link](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477?pvs=74) (downstairs in Clive Davis; gallery closes at 6:00)
+- 5:25–5:35 Danielle Riss, [project link](https://childish-durian-8dc.notion.site/Final-Documentation-ML-4338566b226180f8a2a0e15b56ceb2df?pvs=74)  [slides](https://docs.google.com/presentation/d/1V5QGbZKL9XDLuiriPNYsHoQOzA462k6xLiTZxVS-CMI/edit?usp=sharing)
 - 5:35–5:45 Meena, [MyCelium](https://meenamangroo16.wixsite.com/my-site/post/mycelium-part-3-final-presentation)
 - 5:45–5:55 Lucy Liu, [Lock In](https://lucyliu.xyz/lock-in.html)
 - 5:55–6:05 Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/)
