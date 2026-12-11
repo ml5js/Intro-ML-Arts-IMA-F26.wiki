@@ -23,7 +23,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 7:00–7:10 Eric, [project link]()
 - 7:10–7:20 Sally Song, [project link]()
 - 7:20–7:30 Bella, [project link]()
-- 7:30–7:40 Jiqi Zhuang, [project link]()
+- 7:30–7:40 Ervin, [project link]()
 - 7:40–7:50 Fiona, [project link]()
 - 7:50–8:00 Jason, [project link]()
 - 8:00–8:10 Angelica, [project link]()
