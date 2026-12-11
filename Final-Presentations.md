@@ -10,6 +10,7 @@
 - Meena, [MyCelium](https://meenamangroo16.wixsite.com/my-site/post/mycelium-part-3-final-presentation)
 - Danielle Riss, [[Project link / Slides link](https://childish-durian-8dc.notion.site/Riss-Intro-to-ML-Final-Proposal-4178566b2261807f8d1ef4c5c1aa9477?pvs=74)](Final Proposal)
 - Lucy Liu, [[Project link / Slides link](https://lucyliu.xyz/lock-in.html)](Final Proposal)
+- Claire,[Last Meal](https://hungrykoala3.github.io/Last-Meal/)
 - BREAK 6:40 - 6:50
 
 - Thank you!
