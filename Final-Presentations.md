@@ -13,7 +13,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 5:45–5:55 Lucy Liu, [Lock In](https://lucyliu.xyz/lock-in.html)
 - 6:05–6:15 Mahsa, [project link](https://docs.google.com/presentation/d/1e4Cz8v9emn37Rd7OkV8r4Bl61F20RoAKhzVs1dT3Ns0/edit?usp=sharing)
 - 6:15–6:25 Amina, [Read Wear](https://github.com/am13870/ReadWear)
-- 6:25–6:35 Yiyan Luo, [project link]()
+- 6:25–6:35 Yiyan Luo, [project link](https://app.notion.com/p/final-doc-42b63f5883ff8065aaa5c63b766fba69?source=copy_link)
 - 6:35–6:45 Jamie, [ShotOn](https://docs.google.com/presentation/d/16RB9Poz3eSOaBumahkp5bS6sf8LahQ3VLuj4lpLOFeg/edit?slide=id.p1#slide=id.p1)
 
 - BREAK 6:45–6:50
