@@ -23,7 +23,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 7:10–7:20 Sally Song, [project link](https://app.notion.com/p/Final-Project-Documentation_Sally-433cd98059f980b58efcdab3d7524494?source=copy_link), [presentation](https://docs.google.com/presentation/d/1f4A5WDbdC7hBQZuRovIYUEile5r9e_KlFjW74U0RCpc/edit?usp=sharing)
 - 7:20–7:30 Bella, [project link]()
 - 7:30–7:40 Ervin, [project link](https://docs.google.com/presentation/d/1_kmUnyvJniu76gwDXIjFBMcoDDNCZg8LwFMCV1JPiUc/edit?usp=sharing)
-- 7:40–7:50 Fiona, [project link]()
+- 7:40–7:50 Fiona, [project link](https://docs.google.com/presentation/d/12QFszWr_LGVB7Jqg1mlvNApI2ilzop0Ihamsyn8HVIs/edit?slide=id.g307d479cd6a_0_19#slide=id.g307d479cd6a_0_19)｜[p5](https://editor.p5js.org/fionawyh/full/pS9DpcX6Ck)
 - 7:50–8:00 Jason, [project link]()
 - 8:00–8:10 Angelica, [project link](https://dancing-halva-018ac9.netlify.app/)
 - Claire, [Last Meal](https://hungrykoala3.github.io/Last-Meal/) | [Final Project Notion Page](https://app.notion.com/p/Last-Meal-4326ca66d29580b9b8c5f05d6f5fdf41?source=copy_link) | [Slide](https://www.figma.com/deck/7NA5xC32nAzNPG2yjsukfn/Last-Meal?node-id=0-33&viewport=-87%2C-17%2C0.49&t=uGFN2sEXm4WhPpQp-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
