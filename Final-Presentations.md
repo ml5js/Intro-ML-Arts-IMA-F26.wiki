@@ -12,7 +12,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 - 5:35–5:45 Meena, [MyCelium](https://meenamangroo16.wixsite.com/my-site/post/mycelium-final-project-documentation)
 - 5:45–5:55 Lucy Liu, [Lock In](https://lucyliu.xyz/lock-in.html), [Lock In documentation](figma.com/board/tJpzQMuCopumpGpJGmS89F/lock-in--hands-free-·-graphics?node-id=84-239&p=f&t=AJ7V0DJjUsWnpyJe-0)
 - 6:05–6:15 Mahsa, [project link](https://docs.google.com/presentation/d/1e4Cz8v9emn37Rd7OkV8r4Bl61F20RoAKhzVs1dT3Ns0/edit?usp=sharing)
-- 6:15–6:25 Amina, [Read Wear](https://github.com/am13870/ReadWear)
+- 6:15–6:25 Amina, [Read Wear](https://github.com/am13870/ReadWear), [Project Documentation](https://app.notion.com/p/ML-for-the-Arts-3d8af54bafa58099abbac0c9caf70fd7)
 - 6:25–6:35 Yiyan Luo, [project link](https://app.notion.com/p/final-doc-42b63f5883ff8065aaa5c63b766fba69?source=copy_link)
 - 6:35–6:45 Jamie, [ShotOn](https://docs.google.com/presentation/d/16RB9Poz3eSOaBumahkp5bS6sf8LahQ3VLuj4lpLOFeg/edit?slide=id.p1#slide=id.p1)
 
