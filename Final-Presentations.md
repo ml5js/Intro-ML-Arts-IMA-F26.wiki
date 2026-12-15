@@ -18,7 +18,7 @@ Class is 5:20–8:20. Each presentation is 8–10 minutes. Slots below are 10 mi
 
 - BREAK 6:45–6:50
 
-- 6:50–7:00 Jessica, [project link](https://eskim060314-sudo.github.io/Dear-Future-Final/)
+- 6:50–7:00 Jessica, [project link](https://eskim060314-sudo.github.io/Dear-Future-Final/) | [Blog Post](https://app.notion.com/p/Final-Project-43364764e32d805b8c35fda6e3280b4d)
 - 7:00–7:10 Eric, [project link]()
 - 7:10–7:20 Sally Song, [project link](https://app.notion.com/p/Final-Project-Documentation_Sally-433cd98059f980b58efcdab3d7524494?source=copy_link), [presentation](https://docs.google.com/presentation/d/1f4A5WDbdC7hBQZuRovIYUEile5r9e_KlFjW74U0RCpc/edit?usp=sharing)
 - 7:20–7:30 Bella, [project link] Project King - Final Documentation（https://docs.google.com/document/d/1-EM-nqkZ7dPqiqIlT55ALwBFsMqk8FEV/edit?usp=drivesdk&ouid=114768753781439974853&rtpof=true&sd=true)
